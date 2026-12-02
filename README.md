@@ -12,7 +12,7 @@ Proyek ini dikembangkan secara bertahap. Praktikum 10 menyiapkan halaman form da
 
 ## Struktur Folder
 ```text
-minggu10/
+buku-tamu/
 ├── index.php
 ├── style.css
 ├── latihan.php
@@ -27,15 +27,15 @@ minggu10/
 - Browser dan editor kode.
 
 ## Cara Menjalankan
-1. Letakkan folder `minggu10` di `C:\xampp\htdocs\`.
+1. Letakkan folder `buku-tamu` di `C:\xampp\htdocs\`.
 2. Jalankan Apache melalui XAMPP Control Panel.
-3. Buka `http://localhost/minggu11/index.php`.
+3. Buka `http://localhost/buku-tamu/index.php`.
 4. Isi nama, email, dan pesan, lalu tekan **Kirim**.
 5. Data dikirim ke `proses.php` menggunakan metode POST.
 
 Halaman pendukung:
-- `http://localhost/minggu11/latihan.php`
-- `http://localhost/minggu11/cek-lingkungan.php`
+- `http://localhost/buku-tamu/latihan.php`
+- `http://localhost/buku-tamu/cek-lingkungan.php`
 
 ## Praktikum 10 — Dasar Program PHP dan Form
 - `index.php`: form Buku Tamu berisi nama, email, dan pesan.
@@ -118,7 +118,7 @@ Isi berdasarkan pengujian yang benar-benar dilakukan. Jangan menandai berhasil s
 - Hasil uji ulang: [Isi hasil]
 
 ## Git dan Repository
-Jalankan dari terminal pada folder `minggu11`:
+Jalankan dari terminal pada folder `buku-tamu`:
 ```bash
 git status
 git add index.php style.css latihan.php proses.php cek-lingkungan.php README.md
@@ -128,8 +128,7 @@ git push origin main
 Jika tidak ada perubahan baru, Git dapat menampilkan `nothing to commit, working tree clean`. Sesuaikan `main` jika nama branch utama berbeda.
 
 ## Luaran Akhir
-- Repository GitHub: [Isi tautan repository]
+- Repository GitHub: https://github.com/Erisa0517/Buku-Tamu.git
 - Video demonstrasi: [Isi tautan video jika tersedia]
 
 ---
-Lengkapi NIM, tautan repository/video, catatan perbaikan, dan hasil uji aktual sebelum dikumpulkan. 
